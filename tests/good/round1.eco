@@ -1,0 +1,4 @@
+let money: Money = 16000;
+buy(AWP);
+buy_armor();
+play_round();

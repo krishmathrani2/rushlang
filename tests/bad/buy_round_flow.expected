@@ -1,0 +1,1 @@
+static analysis error: cannot prove AK47 ($2700) is affordable on this branch — `money` may be as low as $0 (line 5, col 9)

@@ -1,0 +1,5 @@
+let money: Money = 10000;
+buy(AK47);
+buy_armor();
+print(money);
+print(loss_bonus(3));

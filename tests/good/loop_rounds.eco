@@ -1,0 +1,6 @@
+let money: Money = 800;
+let rounds: Int = 0;
+while (rounds < 3) {
+    play_round();
+    let rounds: Int = rounds + 1;
+}

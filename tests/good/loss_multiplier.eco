@@ -1,0 +1,4 @@
+let money: Money = 4000;
+let multiplier: Percent = 0.25;
+let refund: Money = money * multiplier;
+print(refund);

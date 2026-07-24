@@ -1,0 +1,2 @@
+let money: Money = 1550;
+buy(AWP);

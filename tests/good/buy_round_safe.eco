@@ -1,0 +1,9 @@
+fn buy_round(money: Money) {
+    if (money >= 4750) {
+        buy(AWP);
+    } else {
+        if (money >= 2700) {
+            buy(AK47);
+        }
+    }
+}
