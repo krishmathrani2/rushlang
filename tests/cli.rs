@@ -3,7 +3,7 @@ use std::path::Path;
 use std::process::Command;
 
 fn bin() -> &'static str {
-    env!("CARGO_BIN_EXE_ecolang")
+    env!("CARGO_BIN_EXE_rushlang")
 }
 
 fn eco_files(dir: &str) -> Vec<String> {
@@ -28,7 +28,7 @@ fn good_programs_compile_and_run() {
     let files = eco_files("tests/good");
     assert!(!files.is_empty(), "expected at least one tests/good/*.eco file");
     for f in files {
-        let output = Command::new(bin()).arg(&f).output().expect("failed to run ecolang");
+        let output = Command::new(bin()).arg(&f).output().expect("failed to run rushlang");
         assert!(
             output.status.success(),
             "expected {f} to succeed, but it failed.\nstdout: {}\nstderr: {}",
@@ -47,7 +47,7 @@ fn bad_programs_fail_with_expected_error() {
         let expected = fs::read_to_string(&expected_path)
             .unwrap_or_else(|_| panic!("missing expected file: {}", expected_path.display()));
 
-        let output = Command::new(bin()).arg(&f).output().expect("failed to run ecolang");
+        let output = Command::new(bin()).arg(&f).output().expect("failed to run rushlang");
         assert!(!output.status.success(), "expected {f} to fail, but it succeeded");
 
         let stderr = String::from_utf8_lossy(&output.stderr);
@@ -67,7 +67,7 @@ fn golden_programs_match_snapshot() {
         let expected = fs::read_to_string(&expected_path)
             .unwrap_or_else(|_| panic!("missing golden file: {}", expected_path.display()));
 
-        let output = Command::new(bin()).arg(&f).output().expect("failed to run ecolang");
+        let output = Command::new(bin()).arg(&f).output().expect("failed to run rushlang");
         assert!(
             output.status.success(),
             "expected golden {f} to succeed.\nstderr: {}",

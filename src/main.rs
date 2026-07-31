@@ -111,7 +111,7 @@ fn run_file(path: &str, dump: Option<&str>) {
 }
 
 fn repl() {
-    println!("ecolang — CS2 buy-phase minigame REPL. Type `exit` to quit.");
+    println!("rushlang — CS2 buy-phase minigame REPL. Type `exit` to quit.");
     let mut table = typecheck::SymbolTable::new();
     table.sync_known_money("money", STARTING_MONEY);
     let mut vm = vm::Vm::new(STARTING_MONEY);

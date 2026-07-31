@@ -1,9 +1,8 @@
-# ecolang
+# RUSHLANG
 
-A toy programming language + compiler pipeline, themed as a CS2 buy-phase
-economy simulator. Source → lexer → parser → type checker (+ flow-sensitive
-static analysis) → bytecode → stack-based VM. The VM doubles as an
-interactive terminal minigame.
+Programming language + compiler pipeline, themed as a CS2 buy-phase economy simulator. 
+Source → lexer → parser → type checker (+ flow-sensitive static analysis) → bytecode → stack-based VM. 
+The VM doubles as an interactive terminal minigame.
 
 The headline feature: the type checker has a "unit system" for money.
 `Money + Percent` is a compile error the same way mixing `Meters + Seconds`
